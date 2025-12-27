@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= filename %></title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-900 text-slate-100">
+
+  <div class="min-h-screen p-6">
+
+    <!-- HEADER -->
+    <header class="max-w-3xl mx-auto mb-6">
+      <a href="/" class="text-sm text-rose-400 hover:underline">
+        ← Back to Home
+      </a>
+    </header>
+
+    <!-- CONTENT -->
+    <section class="max-w-3xl mx-auto">
+      <div class="bg-slate-800 border border-slate-700 rounded-2xl p-6">
+
+        <!-- TITLE -->
+        <h1 class="text-xl font-semibold mb-4 break-words">
+          📝 <%= filename %>
+        </h1>
+
+        <!-- BODY -->
+        <div
+          class="text-sm leading-relaxed whitespace-pre-wrap
+                 bg-slate-900
+                 border border-slate-700
+                 rounded-xl p-4"
+        >
+          <%= data %>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+
+</body>
+</html>

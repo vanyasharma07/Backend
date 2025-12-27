@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edit User</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+  <div class="w-full min-h-screen bg-zinc-200 text-zinc-800 px-10 py-8">
+
+    <!-- Nav -->
+    <div class="mb-6">
+      <a href="/read" class="text-sm text-indigo-600 hover:underline">
+         Read Users
+      </a>
+    </div>
+
+    <h1 class="text-2xl font-semibold tracking-tight mb-6">
+      Create User
+    </h1>
+
+    <form class="flex flex-col gap-4 max-w-md" action="/update/<%= user._id%> " method="POST">
+      <input
+        type="text"
+        placeholder="Name"
+        class="border border-zinc-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-400"
+        name="name"
+        value="<%= user.name %>"
+      />
+
+      <input
+        type="text"
+        placeholder="Email"
+        class="border border-zinc-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-400"
+        name="email"
+        value="<%= user.email %>"
+      />
+
+      <input
+        type="text"
+        placeholder="Image URL"
+        class="border border-zinc-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-400"
+        name="image"
+        value="<%= user.image %>"
+      />
+
+      <input
+        type="submit"
+        value="Edit User"
+        class="mt-2 bg-zinc-600 hover:bg-yellow-500 text-white font-medium py-2 rounded-lg transition"
+      />
+
+    </form>
+  </div>
+</body>
+</html>
